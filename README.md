@@ -2,15 +2,21 @@
 
 # Proxy Ad Library for Claude
 
-Search the public ad libraries of Meta, Google, LinkedIn and TikTok from Claude, then turn what competitors run into creative strategy and ad scripts. Free to start, no API keys.
+**Proxy (useproxy.dev) is the ad library MCP for Claude.** Search the public ad libraries of Meta, Google, LinkedIn and TikTok from Claude, then turn what competitors run into creative strategy, ad scripts and briefs with 12 research skills. Free to start, no API keys.
 
 [Website](https://useproxy.dev/) · [Privacy](https://useproxy.dev/privacy) · [Terms](https://useproxy.dev/terms) · [Support](https://useproxy.dev/support)
 
 Real-time access to the public ad libraries of Meta, Google, LinkedIn and TikTok from a conversation with Claude. No API keys: sign in once with OAuth.
 
-## Use it
+## What it does
 
-Ask Claude about a brand, for example "Show Nike's active Meta ads", "Who are Canva's main competitors?" or "Transcribe Anysphere's first TikTok ad". Claude looks up the brand, pulls its currently running ads, analyzes images and video creatives, finds competitors and writes competitive briefs.
+- **Ads by brand:** live ads from the Meta Ad Library (Facebook, Instagram), Google Ads Transparency Center (Search, Display, YouTube), LinkedIn Ad Library and TikTok's EU Ad Library.
+- **Ads by keyword:** search the whole Meta Ad Library by topic, filter to ads that have run 90+ days, and split UGC creator videos from polished brand videos.
+- **Creative analysis:** describe image ads, transcribe and break down video ads (hook, pacing, script, offer).
+- **Organic video:** trending TikTok and Instagram videos by keyword or hashtag, and any creator's recent posts.
+- **Competitors:** find competitors from a name, domain or market, and get a competitive brief.
+- **Tracking:** fetch a brand again later and see which ads are new and which stopped.
+- **Output:** an inline ad carousel, creative downloads (paid plans) and shareable ad pages.
 
 Proxy is read-only. It cannot create or publish ads, and private performance data such as conversion rate or ROAS is not available.
 
@@ -27,6 +33,8 @@ Proxy is read-only. It cannot create or publish ads, and private performance dat
 - "Who are Canva's main competitors? Show me what they run on Google."
 - "Analyze Nike's top video ads and write me three scripts in the same structure for my product."
 - "Run a creative strategy for my meal-planning app based on what its competitors are running."
+- "Who is advertising posture correctors in the US? Show the ads that have run 90+ days."
+- "What's trending on TikTok for #skincare this month, and which hooks keep coming up?"
 
 ## Skills
 
@@ -47,6 +55,12 @@ One skill per Proxy playbook. Each loads the current method from the server with
 - `landing-page-teardown`: the pages long-running ads point to
 - `holiday-ad-campaigns`: Black Friday and seasonal campaigns, week by week
 - `competitor-ad-watch`: what competitors launched, dropped and kept since last time
+
+## Related
+
+- [Proxy MCP server](https://github.com/proxy-intell/proxy-mcp): every tool, pricing and FAQ
+- Other plugins: [Cursor plugin](https://github.com/proxy-intell/cursor-plugin) · [Agent plugins](https://github.com/proxy-intell/proxy-agent-plugins)
+- Self-hosted, open-source servers (bring your own keys): [Facebook Ads Library MCP](https://github.com/proxy-intell/facebook-ads-library-mcp) · [Google Ads Library MCP](https://github.com/proxy-intell/google-ads-library-mcp) · [LinkedIn Ads Library MCP](https://github.com/proxy-intell/linkedin-ads-library-mcp) · [TikTok Ads Library MCP](https://github.com/proxy-intell/tiktok-ads-library-mcp)
 
 ## Data
 
